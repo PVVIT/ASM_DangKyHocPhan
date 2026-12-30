@@ -1,0 +1,4 @@
+CT101|Lap trinh can ban|3|
+CT102|Cau truc du lieu va Giai thuat|4|CT101
+CT103|Co so du lieu|3|CT101
+CT104|He dieu hanh|3|CT102

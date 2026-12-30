@@ -1,0 +1,3 @@
+LHP001|CT102|TS. Nguyen Van X|A201|Thu 2 (1-3)|40|0
+LHP002|CT102|ThS. Tran Thi Y|A202|Thu 4 (4-6)|35|0
+LHP003|CT103|ThS. Le Van Z|B105|Thu 5 (1-3)|45|0

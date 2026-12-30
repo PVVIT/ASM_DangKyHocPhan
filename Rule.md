@@ -1,4 +1,4 @@
-QUY TẮC BẮT BUỘC CỦA DỰ ÁN (ĐỀ TÀI 10: HỆ THỐNG ĐĂNG KÝ HỌC PHẦN)
+QUY TẮC BẮT BUỘC CỦA DỰ ÁN HỆ THỐNG ĐĂNG KÝ HỌC PHẦN Nhóm N
 Tài liệu này quy định các nguyên tắc kỹ thuật bắt buộc đối với mọi mã nguồn trong dự án Hệ thống Đăng ký Học phần (môn Cấu trúc dữ liệu & Giải thuật).
 
 1. Chuẩn ngôn ngữ & Phong cách lập trình
